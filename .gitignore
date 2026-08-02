@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite_cache/
+__pycache__/
+.pytest_cache/
+artifacts/
+*.tsbuildinfo
+*.local
+*.key
+keys.json
+.env
+.env.*
+_pub/
